@@ -1,0 +1,55 @@
+Section,Item,Detail/Response
+Title,Vendor Interview Questionnaire,
+Subtitle,Laptop Repair vs Replacement among University Students,
+Purpose,Purpose,"This interview is conducted to understand local laptop repair practices, costs, lifetime extension, repair-vs-replacement decisions, and end-of-life practices. The collected information will support the development of a student-focused sustainable laptop decision-support system."
+Q1,What are the most common laptop problems you receive from university students?,"Please select and rank the TOP 5 most common problems (1 = most common). Possible problems: Battery, SSD/HDD, RAM, Display, Keyboard, Charging Port, Motherboard, Cooling/Fan, Hinge/Body, Software/OS, Other."
+Q1 Table - Rank,1 Battery,Gives less backup
+Q1 Table - Rank,2 SSD / HDD,Laptop or PC is being slow
+Q1 Table - Rank,3 RAM,"Display problem, restarts automatically"
+Q1 Table - Rank,4 Charging Port,Charging problem
+Q1 Table - Rank,5 Cooling / Fan,Laptop produces more heat and shuts down
+Q2,What is the typical repair or replacement cost for the most common laptop problems?,Please provide an approximate cost range in BDT. If the cost varies by laptop model, please provide a typical range.
+Q2 Table - Cost,Battery (New Battery),1800 - 2000 tk
+Q2 Table - Cost,SSD/HDD (No repair / New),3500 / 4000 tk
+Q2 Table - Cost,RAM New 8GB DDR-4,7000 tk
+Q2 Table - Cost,Display for change,3500 - 4500 tk
+Q2 Table - Cost,Keyboard New (No repair),800 - 4000 tk
+Q2 Table - Cost,Charging Port,800 - 1200 tk (Repair)
+Q2 Table - Cost,Motherboard,2000 - 2500 tk (Repair)
+Q2 Table - Cost,Cooling/Fan,"500 tk (repair), 1500 tk (New)"
+Q2 Table - Cost,Other common repair,500 - 1000 tk
+Q3,"After repairing or upgrading a laptop, how much additional usable lifetime can typically be expected?",
+Q3 Table - Lifetime,Battery replacement,6 months
+Q3 Table - Lifetime,SSD/HDD replacement or upgrade,3 years
+Q3 Table - Lifetime,RAM upgrade,3 to 5 years
+Q3 Table - Lifetime,Cooling/Fan repair,3 years
+Q3 Table - Lifetime,Major repair,1 year
+Q4,How easy is it to repair or replace the following components in the local market?,1 = Very difficult, 5 = Very easy
+Q4 Table - Ease,Battery,1
+Q4 Table - Ease,SSD/HDD,2
+Q4 Table - Ease,RAM,2
+Q4 Table - Ease,Display,1
+Q4 Table - Ease,Keyboard,2
+Q4 Table - Ease,Charging Port,3
+Q4 Table - Ease,Motherboard,3
+Q4b,"Which component is generally the most difficult to repair or replace, and why?",(Not answered)
+Q5,"Based on your professional experience, what conditions make you recommend REPAIR instead of REPLACEMENT, and what conditions make you recommend REPLACEMENT instead of REPAIR?",
+Q5 - Recommend REPAIR when,1,Repair cost is low compared with replacement cost
+Q5 - Recommend REPAIR when,2,Laptop is relatively new
+Q5 - Recommend REPAIR when,3,Required parts are available
+Q5 - Recommend REPAIR when,4,Repair can significantly extend useful lifetime
+Q5 - Recommend REPAIR when,5,Laptop performance is still sufficient
+Q5 - Recommend REPLACEMENT when,1,Repair cost is high compared with replacement cost
+Q5 - Recommend REPLACEMENT when,2,Laptop is too old
+Q5 - Recommend REPLACEMENT when,3,Multiple major components are damaged
+Q5 - Recommend REPLACEMENT when,4,Motherboard is severely damaged
+Q5 - Recommend REPLACEMENT when,5,Required parts are unavailable
+Q5 - Recommend REPLACEMENT when,6,Repair would provide only a short additional lifetime
+Q5 - Recommend REPLACEMENT when,7,Laptop performance is insufficient
+Q6,Approximately what repair-cost-to-replacement-cost ratio would you consider reasonable for recommending repair?,Repair Cost / Replacement Cost
+Q6 Answer,Ratio,<20%
+Q7,"At approximately what laptop age does repair become less economically practical, according to your experience?",Approximately: 5 years
+Q8,Which repair or upgrade options are most effective in extending laptop use and delaying the purchase of a new laptop?,Please select and rank the TOP 3. (Examples: SSD upgrade, RAM upgrade, battery replacement, cooling repair, etc.)
+Q8 Answer,1,SSD upgrade
+Q8 Answer,2,RAM upgrade
+Q8 Answer,3,Battery replacement

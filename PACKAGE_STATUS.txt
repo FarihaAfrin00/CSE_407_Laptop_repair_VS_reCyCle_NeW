@@ -1,0 +1,4 @@
+STATUS: READY FOR MODEL EXPORT, NOT PRODUCTION-READY
+MODEL ARTIFACT: MISSING BY DESIGN
+NEXT REQUIRED ACTION: run scripts/export_final_model_from_colab.py in the existing Colab runtime after Cell 51 succeeds
+VERIFICATION REQUIRED: scripts/verify_final_model.py must pass

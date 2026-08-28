@@ -1,0 +1,100 @@
+section,item,detail,vendor,normalized_item
+Title,Vendor Interview Questionnaire,,vendor_1,vendor interview questionnaire
+Subtitle,Laptop Repair vs Replacement among University Students,,vendor_1,laptop repair vs replacement among university students
+Purpose,Purpose,"This interview is conducted to understand local laptop repair practices, costs, lifetime extension, repair-vs-replacement decisions, and end-of-life practices. The collected information will support the development of a student-focused sustainable laptop decision-support system.",vendor_1,purpose
+Q1,What are the most common laptop problems you receive from university students?,"Please select and rank the TOP 5 most common problems (1 = most common). Possible problems: Battery, SSD/HDD, RAM, Display, Keyboard, Charging Port, Motherboard, Cooling/Fan, Hinge/Body, Software/OS, Other.",vendor_1,what are the most common laptop problems you receive from university students?
+Q1 Table - Rank,1 Battery,Gives less backup,vendor_1,1 battery
+Q1 Table - Rank,2 SSD / HDD,Laptop or PC is being slow,vendor_1,2 ssd / hdd
+Q1 Table - Rank,3 RAM,"Display problem, restarts automatically",vendor_1,3 ram
+Q1 Table - Rank,4 Charging Port,Charging problem,vendor_1,4 charging port
+Q1 Table - Rank,5 Cooling / Fan,Laptop produces more heat and shuts down,vendor_1,5 cooling / fan
+Q2 Table - Cost,Battery (New Battery),1800 - 2000 tk,vendor_1,battery (new battery)
+Q2 Table - Cost,SSD/HDD (No repair / New),3500 / 4000 tk,vendor_1,ssd/hdd (no repair / new)
+Q2 Table - Cost,RAM New 8GB DDR-4,7000 tk,vendor_1,ram new 8gb ddr-4
+Q2 Table - Cost,Display for change,3500 - 4500 tk,vendor_1,display for change
+Q2 Table - Cost,Keyboard New (No repair),800 - 4000 tk,vendor_1,keyboard new (no repair)
+Q2 Table - Cost,Charging Port,800 - 1200 tk (Repair),vendor_1,charging port
+Q2 Table - Cost,Motherboard,2000 - 2500 tk (Repair),vendor_1,motherboard
+Q2 Table - Cost,Cooling/Fan,"500 tk (repair), 1500 tk (New)",vendor_1,cooling/fan
+Q2 Table - Cost,Other common repair,500 - 1000 tk,vendor_1,other common repair
+Q3,"After repairing or upgrading a laptop, how much additional usable lifetime can typically be expected?",,vendor_1,"after repairing or upgrading a laptop, how much additional usable lifetime can typically be expected?"
+Q3 Table - Lifetime,Battery replacement,6 months,vendor_1,battery replacement
+Q3 Table - Lifetime,SSD/HDD replacement or upgrade,3 years,vendor_1,ssd/hdd replacement or upgrade
+Q3 Table - Lifetime,RAM upgrade,3 to 5 years,vendor_1,ram upgrade
+Q3 Table - Lifetime,Cooling/Fan repair,3 years,vendor_1,cooling/fan repair
+Q3 Table - Lifetime,Major repair,1 year,vendor_1,major repair
+Q4 Table - Ease,Battery,1,vendor_1,battery
+Q4 Table - Ease,SSD/HDD,2,vendor_1,ssd/hdd
+Q4 Table - Ease,RAM,2,vendor_1,ram
+Q4 Table - Ease,Display,1,vendor_1,display
+Q4 Table - Ease,Keyboard,2,vendor_1,keyboard
+Q4 Table - Ease,Charging Port,3,vendor_1,charging port
+Q4 Table - Ease,Motherboard,3,vendor_1,motherboard
+Q4b,"Which component is generally the most difficult to repair or replace, and why?",(Not answered),vendor_1,"which component is generally the most difficult to repair or replace, and why?"
+Q5,"Based on your professional experience, what conditions make you recommend REPAIR instead of REPLACEMENT, and what conditions make you recommend REPLACEMENT instead of REPAIR?",,vendor_1,"based on your professional experience, what conditions make you recommend repair instead of replacement, and what conditions make you recommend replacement instead of repair?"
+Q5 - Recommend REPAIR when,1,Repair cost is low compared with replacement cost,vendor_1,1
+Q5 - Recommend REPAIR when,2,Laptop is relatively new,vendor_1,2
+Q5 - Recommend REPAIR when,3,Required parts are available,vendor_1,3
+Q5 - Recommend REPAIR when,4,Repair can significantly extend useful lifetime,vendor_1,4
+Q5 - Recommend REPAIR when,5,Laptop performance is still sufficient,vendor_1,5
+Q5 - Recommend REPLACEMENT when,1,Repair cost is high compared with replacement cost,vendor_1,1
+Q5 - Recommend REPLACEMENT when,2,Laptop is too old,vendor_1,2
+Q5 - Recommend REPLACEMENT when,3,Multiple major components are damaged,vendor_1,3
+Q5 - Recommend REPLACEMENT when,4,Motherboard is severely damaged,vendor_1,4
+Q5 - Recommend REPLACEMENT when,5,Required parts are unavailable,vendor_1,5
+Q5 - Recommend REPLACEMENT when,6,Repair would provide only a short additional lifetime,vendor_1,6
+Q5 - Recommend REPLACEMENT when,7,Laptop performance is insufficient,vendor_1,7
+Q6,Approximately what repair-cost-to-replacement-cost ratio would you consider reasonable for recommending repair?,Repair Cost / Replacement Cost,vendor_1,approximately what repair-cost-to-replacement-cost ratio would you consider reasonable for recommending repair?
+Q6 Answer,Ratio,<20%,vendor_1,ratio
+Q7,"At approximately what laptop age does repair become less economically practical, according to your experience?",Approximately: 5 years,vendor_1,"at approximately what laptop age does repair become less economically practical, according to your experience?"
+Q8 Answer,1,SSD upgrade,vendor_1,1
+Q8 Answer,2,RAM upgrade,vendor_1,2
+Q8 Answer,3,Battery replacement,vendor_1,3
+Title,Vendor Interview Questionnaire,,vendor_2,vendor interview questionnaire
+Subtitle,Laptop Repair vs Replacement among University Students,,vendor_2,laptop repair vs replacement among university students
+Purpose,Purpose,"This interview is conducted to understand local laptop repair practices, costs, lifetime extension, repair-vs-replacement decisions, and end-of-life practices. The collected information will support the development of a student-focused sustainable laptop decision-support system.",vendor_2,purpose
+Q1,What are the most common laptop problems you receive from university students?,"Please select and rank the TOP 5 most common problems (1 = most common). Possible problems: Battery, SSD/HDD, RAM, Display, Keyboard, Charging Port, Motherboard, Cooling/Fan, Hinge/Body, Software/OS, Other.",vendor_2,what are the most common laptop problems you receive from university students?
+Q1 Table - Rank,1 Battery,"Low backup, fast battery draining, swelling, or failure to charge",vendor_2,1 battery
+Q1 Table - Rank,2 SSD / HDD,"System slowness, high disk usage, boot failures, corrupt sectors",vendor_2,2 ssd / hdd
+Q1 Table - Rank,3 RAM,"System freezing, multitasking lag, auto-restarts, BSOD (Blue Screen)",vendor_2,3 ram
+Q1 Table - Rank,4 Charging Port,"Thermal throttling, excessive heat, loud fan noise, sudden shutdowns",vendor_2,4 charging port
+Q1 Table - Rank,5 Cooling / Fan,"Loose connection, intermittent charging, requiring cable angles",vendor_2,5 cooling / fan
+Q2 Table - Cost,Battery (New Battery),2000 - 3500 tk,vendor_2,battery (new battery)
+Q2 Table - Cost,SSD/HDD (No repair / New),2200 - 4500 tk,vendor_2,ssd/hdd (no repair / new)
+Q2 Table - Cost,RAM New 8GB DDR-4,2200 - 3200 tk,vendor_2,ram new 8gb ddr-4
+Q2 Table - Cost,Display for change,3500 - 6500 tk,vendor_2,display for change
+Q2 Table - Cost,Keyboard New (No repair),1000 - 2500 tk,vendor_2,keyboard new (no repair)
+Q2 Table - Cost,Charging Port,800 - 1500 tk (Repair),vendor_2,charging port
+Q2 Table - Cost,Motherboard,2000 - 4000 tk (Repair),vendor_2,motherboard
+Q2 Table - Cost,Cooling/Fan,"500 - 800 tk (repair), 1200 - 20000 tk (New)",vendor_2,cooling/fan
+Q2 Table - Cost,Other common repair,500 - 1000 tk,vendor_2,other common repair
+Q3,"After repairing or upgrading a laptop, how much additional usable lifetime can typically be expected?",,vendor_2,"after repairing or upgrading a laptop, how much additional usable lifetime can typically be expected?"
+Q3 Table - Lifetime,Battery replacement,1.5 - 2.5 Years,vendor_2,battery replacement
+Q3 Table - Lifetime,SSD/HDD replacement or upgrade,3 - 4 Years,vendor_2,ssd/hdd replacement or upgrade
+Q3 Table - Lifetime,RAM upgrade,3 to 5 years,vendor_2,ram upgrade
+Q3 Table - Lifetime,Cooling/Fan repair,1.5 - 2 Years,vendor_2,cooling/fan repair
+Q3 Table - Lifetime,Major repair,1 - 2 Years,vendor_2,major repair
+Q4 Table - Ease,Battery,3,vendor_2,battery
+Q4 Table - Ease,SSD/HDD,3,vendor_2,ssd/hdd
+Q4 Table - Ease,RAM,4,vendor_2,ram
+Q4 Table - Ease,Display,4,vendor_2,display
+Q4 Table - Ease,Keyboard,2,vendor_2,keyboard
+Q4 Table - Ease,Charging Port,3,vendor_2,charging port
+Q4 Table - Ease,Motherboard,1,vendor_2,motherboard
+Q4b,"Which component is generally the most difficult to repair or replace, and why?","Tracing power shorts, replacing surface-mount ICs, and micro-soldering require specialized schematics, expensive tools, and high labor precision with low success guarantees on heavily damaged boards.",vendor_2,"which component is generally the most difficult to repair or replace, and why?"
+Q5,"Based on your professional experience, what conditions make you recommend REPAIR instead of REPLACEMENT, and what conditions make you recommend REPLACEMENT instead of REPAIR?",,vendor_2,"based on your professional experience, what conditions make you recommend repair instead of replacement, and what conditions make you recommend replacement instead of repair?"
+Q5 - Recommend REPAIR when,1,Repair cost is low relative to replacement cost (<30-40%),vendor_2,1
+Q5 - Recommend REPAIR when,2,Laptop is relatively new (< 4-5 years old),vendor_2,2
+Q5 - Recommend REPAIR when,3,Required parts are readily available locally,vendor_2,3
+Q5 - Recommend REPAIR when,4,Core processing power (CPU/GPU) is still adequate for student workloads,vendor_2,4
+Q5 - Recommend REPAIR when,5,Upgrades (SSD/RAM) yield significant performance gains,vendor_2,5
+Q5 - Recommend REPLACEMENT when,1,Repair cost exceeds 40-50% of buying a working refurbished or new laptop,vendor_2,1
+Q5 - Recommend REPLACEMENT when,2,Laptop age exceeds 5-6 years,vendor_2,2
+Q5 - Recommend REPLACEMENT when,3,"Multiple major failures exist simultaneously (e.g., dead screen + broken motherboard)",vendor_2,3
+Q5 - Recommend REPLACEMENT when,4,Severe motherboard corrosion or unrepairable board damage,vendor_2,4
+Q5 - Recommend REPLACEMENT when,5,Replacement parts are obsolete or unavailable,vendor_2,5
+Q6,Approximately what repair-cost-to-replacement-cost ratio would you consider reasonable for recommending repair?,Repair Cost / Replacement Cost,vendor_2,approximately what repair-cost-to-replacement-cost ratio would you consider reasonable for recommending repair?
+Q7,"At approximately what laptop age does repair become less economically practical, according to your experience?",Approximately: 5 years,vendor_2,"at approximately what laptop age does repair become less economically practical, according to your experience?"
+Q8 Answer,1,SSD upgrade,vendor_2,1
+Q8 Answer,2,RAM upgrade,vendor_2,2
+Q8 Answer,3,Battery replacement,vendor_2,3

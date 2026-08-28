@@ -1,0 +1,13 @@
+item,value,source_note
+model,Logistic Regression,Cell 51 final validated model
+threshold,0.53,Frozen OOF-selected threshold
+feature_1,brand_normalized,Primary ML feature
+feature_2,component,Primary ML feature
+feature_3,vendor,Primary ML feature
+target_0,Replace,Notebook target mapping
+target_1,Repair,Notebook target mapping
+random_state,42,Final model configuration
+class_weight,balanced,Final model configuration
+max_iter,5000,Final model configuration
+lifecycle_framework,3/5/7 years,Notebook Cell 57
+environmental_method,qualitative useful-life extension,No quantified carbon in final Cell 57 layer
